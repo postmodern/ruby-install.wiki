@@ -14,4 +14,4 @@ First collect all the patches you want to apply under one directory, like rvm do
 
     pfiles=(~/.rvm/patches/ruby/1.9.3/p385/railsexpress/*); IFS=,; ruby-install -s /tmp -i ~/.rubies/ruby-1.9.3-p385-patched/ "${pfiles[@]/#/-p }" ruby 1.9.3-p385
 
-This particular example blows up for me at the configure stage. (Some issue with the latest bash, sed on latest arch linux?), but the patches all apply cleanly.. Beware of patch file names with embedded whitespace. I'd remove it/substitute it out first.
+Beware of patch file names with embedded whitespace. I'd remove it/substitute it out first.
