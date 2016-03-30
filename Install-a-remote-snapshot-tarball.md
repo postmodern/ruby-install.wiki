@@ -8,4 +8,5 @@ will install the latest snapshot of JRuby 9K.
 
 Most Ruby implementations have recent snapshots.  Please update the list below:
 
+* https://cache.ruby-lang.org/pub/ruby
 * http://ci.jruby.org/
