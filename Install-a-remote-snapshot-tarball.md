@@ -16,6 +16,6 @@ Install the latest snapshot of Ruby:
 
 Install the latest snapshot of JRuby 9K:
 
-    ruby-install -c -u http://ci.jruby.org/snapshots/master/jruby-bin-9.1.0.0-SNAPSHOT.tar.gz jruby 9.1.0.0-snapshot
+    ruby-install -c -u http://ci.jruby.org/snapshots/master/jruby-bin-9.1.3.0-SNAPSHOT.tar.gz jruby 9.1.3.0-snapshot
 
 * http://ci.jruby.org/
