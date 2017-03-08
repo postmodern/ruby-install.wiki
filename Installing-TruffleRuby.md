@@ -7,6 +7,8 @@ First go to http://www.oracle.com/technetwork/oracle-labs/program-languages/down
 ```bash
 cd ~/.rubies
 tar -xzf ~/Downloads/graalvm-0.20-macosx-amd64-jdk8.tar.gz
+cd graalvm-0.20/lib
+ln -s ../language/ruby/lib/mri
 ```
 
 ## Verify
