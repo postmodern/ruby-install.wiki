@@ -13,7 +13,7 @@ tar -xzf ~/Downloads/graalvm-0.20-macosx-amd64-jdk8.tar.gz
 
 Reload `chruby`!
 
-The run
+Then run
 
 ```bash
 chruby graalvm-0.20
