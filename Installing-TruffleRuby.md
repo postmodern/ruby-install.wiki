@@ -20,7 +20,7 @@ chruby graalvm-0.20
 ruby -v
 ```
 
-Should display
+This should display
 
 ```
 truffleruby SNAPSHOT, like ruby 2.3.1 <Java HotSpot(TM) 64-Bit Server VM 1.8.0_111-b14 with Graal> [darwin-x86_64]
