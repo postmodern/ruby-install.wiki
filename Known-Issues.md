@@ -1,6 +1,6 @@
-## Ruby
+# Ruby
 
-### 1.9
+## 1.9
 
 Rubies older than 1.9.3-p429 will not compile with [Clang][clang] and require
 [GCC][gcc] >= 4.2. Normally, Linux and BSD systems will already have GCC
@@ -13,9 +13,9 @@ And run ruby-install again:
 
     ruby-install ruby 2.4.0 -- CC=gcc-4.9
 
-## Rubinius
+# Rubinius
 
-### 1.x / 2.0.x
+## 1.x / 2.0.x
 
 [Rubinius] 1.x and 2.0.x is not supported due to multiple bugs.
 Instead, please use Rubinius >= 2.1.x.
