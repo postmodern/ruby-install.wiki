@@ -1,6 +1,6 @@
 # Ruby
 
-## 1.9
+## 1.9.x
 
 Rubies older than 1.9.3-p429 will not compile with [Clang][clang] and require
 [GCC][gcc] >= 4.2. Normally, Linux and BSD systems will already have GCC
