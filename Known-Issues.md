@@ -13,6 +13,15 @@ And run ruby-install again:
 
     ruby-install ruby 2.4.0 -- CC=gcc-4.9
 
+## 2.2.x
+
+Ruby 2.2.x requires OpenSSL 1.0 and Bundler 1.x:
+
+    brew tap rbenv/tap
+    brew install rbenv/tap/openssl@1.0
+    ruby-install ruby 2.2.0 -- --with-openssl-dir=$(brew --prefix openssl@1.0)
+    ~/.rubies/ruby-2.2.0/bin/gem install bundler -v '~>1'
+
 # Rubinius
 
 ## 1.x / 2.0.x
