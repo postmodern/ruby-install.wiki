@@ -5,7 +5,7 @@
 Rubies older than 1.9.3-p429 will not compile with [Clang][clang] and require
 [GCC][gcc] >= 4.2.
 
-### Linux/BSD
+### Linux / BSD
 
     sudo [apt | dnf | port] install gcc
 
@@ -19,7 +19,7 @@ Rubies older than 1.9.3-p429 will not compile with [Clang][clang] and require
 
 Ruby 2.2.x requires OpenSSL 1.0 and Bundler 1.x.
 
-### Linux/BSD
+### Linux / BSD
 
     ruby-install ruby 2.2.0 -- --with-openssl-dir=/path/to/where/openssl-1.0.x/is/installed
     ~/.rubies/ruby-2.2.0/bin/gem install bundler -v '~>1'
