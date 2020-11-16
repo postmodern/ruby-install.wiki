@@ -3,19 +3,28 @@
 ## 1.9.x
 
 Rubies older than 1.9.3-p429 will not compile with [Clang][clang] and require
-[GCC][gcc] >= 4.2. Normally, Linux and BSD systems will already have GCC
-installed. OS X users can install GCC via [homebrew][brew]:
+[GCC][gcc] >= 4.2.
+
+### Linux/BSD
+
+    sudo [apt | dnf | port] install gcc
+
+### homebrew
 
     brew tap homebrew/versions
     brew install gcc49
-
-And run ruby-install again:
-
     ruby-install ruby 2.4.0 -- CC=gcc-4.9
 
 ## 2.2.x
 
-Ruby 2.2.x requires OpenSSL 1.0 and Bundler 1.x:
+Ruby 2.2.x requires OpenSSL 1.0 and Bundler 1.x.
+
+### Linux/BSD
+
+    ruby-install ruby 2.2.0 -- --with-openssl-dir=/path/to/where/openssl-1.0.x/is/installed
+    ~/.rubies/ruby-2.2.0/bin/gem install bundler -v '~>1'
+
+### homebrew
 
     brew tap rbenv/tap
     brew install rbenv/tap/openssl@1.0
